@@ -1,0 +1,22 @@
+:root {
+  --ion-color-primary: #185FA5;
+  --ion-color-primary-rgb: 24,95,165;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-shade: #155491;
+  --ion-color-primary-tint: #2f6fae;
+  --ion-color-success: #3B6D11;
+  --ion-color-warning: #BA7517;
+  --ion-color-danger: #E24B4A;
+  --ion-background-color: #f4f5f8;
+  --ion-card-background: #ffffff;
+  --dash-blue:   #185FA5;
+  --dash-green:  #3B6D11;
+  --dash-amber:  #BA7517;
+  --dash-red:    #E24B4A;
+  --dash-purple: #534AB7;
+  --dash-muted:  #6b7280;
+}
+ion-content { --background: #f4f5f8; }
+ion-card { border-radius: 12px; box-shadow: 0 1px 6px rgba(0,0,0,0.08); margin: 6px 8px; }
+ion-card-title    { font-size: 13px; font-weight: 600; color: #111827; }
+ion-card-subtitle { font-size: 11px; color: var(--dash-muted); margin-top: 2px; }
